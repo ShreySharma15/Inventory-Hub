@@ -1,4 +1,27 @@
+![Inventory Hub original project banner](docs/assets/banner.svg)
+
 # Inventory Hub
+
+A React inventory interface for maintaining product records, quantities and prices with Firebase sign-in and realtime Firestore updates.
+
+![React](docs/assets/badges/react.svg) ![Vite](docs/assets/badges/vitejs.svg) ![Firebase](docs/assets/badges/firebase.svg) ![Tailwind CSS](docs/assets/badges/tailwindcss.svg)
+
+### [Open the inventory interface →](https://inventory-mangement-system-ten.vercel.app)
+
+*Public page returned HTTP 200 on 4 December 2026; application actions were not tested.*
+
+## Implemented product workflow
+
+- Sign in through Firebase Authentication and observe account state through `AuthContext`.
+- Create, read, update and delete product records from the product form/table interface.
+- Receive ordered product snapshots through Firestore subscriptions.
+- Convert price and quantity to numbers and track creation/update timestamps in the data layer.
+
+![Inventory Hub source-based architecture](docs/assets/architecture.svg)
+
+*Diagram reflects the current source, not proposed production infrastructure.*
+
+## Setup and source boundaries
 
 A React/Vite inventory interface with Firebase Authentication and Firestore
 product create/read/update/delete operations, including realtime subscriptions.
@@ -34,3 +57,11 @@ not part of the inventory app or its build. Its code cells also appear in
 [ImageClassifier](https://github.com/ShreySharma15/ImageClassifier).
 It is retained pending a decision about relocation; do not infer the web app's
 technology stack from GitHub's notebook-heavy language breakdown.
+
+
+A genuine product screenshot was deferred: this checkout has no isolated Firebase fixture or installed frontend dependencies. The public demo shell returned HTTP 200, but no sign-in, live record access or product mutation was performed. Existing branding/favicons are preserved.
+
+
+## Attribution and verification
+
+Application source, dependencies, existing assets and licensing are preserved. No new build, model training, dependency installation or provider/database test is claimed by this documentation refresh. [Technology icon notices](docs/assets/badges/THIRD_PARTY_NOTICES.md). No project software licence was added.
